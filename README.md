@@ -14,3 +14,4 @@ Escape + M freezes the game and hides its window
 Escape + W removes the borders in windowed mode
 5:
 Escape + F limits the FPS to the value specified in file fps_limit.txt
+6: Visual add beans in shop by pressing Escape + G (It depends on the current version of the game)
