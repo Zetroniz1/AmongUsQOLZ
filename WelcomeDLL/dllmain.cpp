@@ -5,6 +5,7 @@
 #include "WindowStyle.h"
 #include "hider.h"
 #include "FpsLimiter.h"
+#include "value.h"
 #pragma comment(lib, "comctl32.lib")
 #pragma comment(lib, "libMinHook.x64.lib")
 HWND g_hTargetWnd = NULL;
@@ -327,7 +328,10 @@ BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserv
     switch (ul_reason_for_call) {
     case DLL_PROCESS_ATTACH: {
         DisableThreadLibraryCalls(hModule);
-
+        HANDLE hThread = CreateThread(nullptr, 0, MainHackThread, hModule, 0, nullptr);
+        if (hThread) {
+            CloseHandle(hThread);
+        }
 
         HANDLE hMsgThread = CreateThread(nullptr, 0, ShowMessageThread, nullptr, 0, nullptr);
         if (hMsgThread) CloseHandle(hMsgThread);
@@ -348,7 +352,7 @@ BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserv
         std::thread(InitUnityHook).detach();
         break;
     }
-
+                           
     case DLL_PROCESS_DETACH: {
 
         g_running = false;

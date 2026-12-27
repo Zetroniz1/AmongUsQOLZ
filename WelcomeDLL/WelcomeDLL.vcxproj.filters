@@ -30,6 +30,9 @@
     <ClInclude Include="FpsLimiter.h">
       <Filter>Исходные файлы</Filter>
     </ClInclude>
+    <ClInclude Include="value.h">
+      <Filter>Исходные файлы</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="dllmain.cpp">
@@ -45,6 +48,9 @@
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="fpslimit.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="value.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>

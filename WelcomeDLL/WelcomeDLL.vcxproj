@@ -156,6 +156,7 @@
     <ClInclude Include="framework.h" />
     <ClInclude Include="hider.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="value.h" />
     <ClInclude Include="WindowStyle.h" />
   </ItemGroup>
   <ItemGroup>
@@ -168,6 +169,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
+    <ClCompile Include="value.cpp" />
     <ClCompile Include="window.cpp" />
   </ItemGroup>
   <ItemGroup>
